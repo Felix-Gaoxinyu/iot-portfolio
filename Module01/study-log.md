@@ -1,158 +1,94 @@
-# Study Log — Module 1
+# Task A — Theory Study Log
 
-**Module:** [Module 1 – Foundations: Electronics, Arduino & Measurement](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/01-foundations-measurement-and-sensor-chain.md)
-**Pod:** **«my name»** and **«pod mate»**
-**Session:** Day 1 (first session)
+Status: **AI-assisted preparation draft**, not proof of completed pod study. Student paraphrasing, reading, discussion and experimental verification are TODO. [my pre-study](../pre-study/README.md) is my own original pre-study record.
 
-> **How to use this file.** Sections 1–5 are Task A from the module. The last section is Task B,
-> filled in after talking to a neighbouring pod. Everything is meant to be filled in during and
-> right after the session, while it is still fresh. Empty rows are placeholders, not failures.
+## References consulted during preparation
 
----
-
-## 1. References I used
-
-The source, and the one concept I understood best from it.
-
-| Source | One concept I understood best from it |
-|---|---|
-| | |
-| | |
-| | |
-
-## 2. Things I googled
-
-| Term | What I found | Source (URL) |
+| Source | Concept used in this draft | Student learning / verification |
 |---|---|---|
-| | | |
-| | | |
-| | | |
+| [Official Module 01](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/01-foundations-measurement-and-sensor-chain.md) | Transduction, conditioning, sampling, uncertainty and experiment requirements | TODO explain to pod |
+| [Espressif ADC API](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html) | Raw codes versus calibrated millivolts; resolution and attenuation | Documentation checked in preparation; actual ADC/DMM comparison TODO |
+| [Espressif GPIO API](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html) | Input pull-up/pull-down, output and digital readings | Documentation checked; actual button/LED test TODO |
 
-## 3. Remarkable things
+Local Core 3.3.12 ADC header/source was also inspected for the APIs used. Documentation is evidence for intended API behaviour, not proof of this board's accuracy.
 
-Surprises, "aha" moments, and counterexamples from my own reading. Short bullets are fine.
+## Vocabulary — draft explanations and illustrative examples
 
--
--
--
-
-## 4. LLM Q&A — and how I verified it
-
-The course rule is to treat every model answer as a **claim to test**, not a fact. For each prompt
-I write down the prompt, a 2–3 line summary, **how I checked it against my own hardware or a
-source**, and **where the model was wrong, vague or over-confident**.
-
-| # | Prompt | Summary | How I verified it | Where it was wrong / vague |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-
-## 5. My two best found explanations or diagrams
-
-### 5.1
-
-- **Source:**
-- **What it taught me:**
-
-### 5.2
-
-- **Source:**
-- **What it taught me:**
-
----
-
-## Vocabulary
-
-Portfolio evidence item 8: define these **in my own words**, each with one example.
-
-| Term | My definition | Example |
+| Term | Explanation | Illustration (not measured here) |
 |---|---|---|
-| Accuracy | | |
-| Precision | | |
-| Resolution | | |
-| Sensitivity | | |
-| Uncertainty | | |
+| Sensor / transducer | Converts a physical quantity into another useful quantity; an electrical sensor is a transducer | An LDR changes resistance with illumination |
+| Conditioning | Adapts a sensor output to the converter using a divider, amplifier, filter or reference | LDR divider converts resistance into voltage |
+| True value | Ideal value sought; usually not known exactly | Actual wiper voltage, approximated by a reference instrument |
+| Error | Measured value minus reference value | A voltage reading consistently higher than a DMM comparison |
+| Uncertainty | Quantified doubt in a result, with stated method/conditions | Report voltage with DMM specification and repeatability, not unjustified decimals |
+| Accuracy | Closeness to the reference/true value | Correct voltage after checking bias; fine digits alone do not prove it |
+| Precision | Agreement among repeated readings under stated conditions | A stable but biased ADC may be precise |
+| Resolution | Smallest reported distinguishable increment | 12-bit codes have finer ideal spacing than 10-bit codes |
+| Range / span | Input interval supported / difference between endpoints | A specified ADC input range depends on attenuation and chip |
+| Sensitivity | Change in output per input change | A hypothetical 10 mV/°C sensor changes 10 mV for 1 °C |
+| Systematic / random error | Persistent bias / fluctuating scatter | Offset needs correction; averaging can reduce random scatter under suitable assumptions |
 
----
+TODO: rewrite key terms in my own words and give personal examples before claiming learning.
 
-## Lab results
+## Digital signal chain and calculated examples
 
-### ADC: the precision dance
+Physical quantity → transducer → conditioning → ADC sampling/quantization → MCU scaling/filtering/calibration → system decision → actuator driver.
 
-Measured on a potentiometer swept across its full range.
+- With an **assumed ideal 3.3 V full-scale model**, `q=3.3/2^n`: 12-bit q≈0.806 mV, 10-bit q≈3.223 mV. These are theoretical calculations, not observed hardware steps. Codes run 0 to `2^n-1`.
+- Ideal rounding quantization error is bounded by about ±q/2 under the ideal quantizer model; real offset, gain, nonlinearity and noise add errors. Rail saturation breaks a simple full-range interpretation.
+- On classic ESP32, 9–12-bit settings affect SAR resolution. Attenuation sets input scaling. The supply rail is not the internal ADC reference; `raw*3.3/2^n` is a classroom comparison, not a calibrated voltage guarantee.
+- A band-limited signal needs a sample rate above twice its highest relevant frequency for ideal reconstruction; practical anti-alias filtering and margin are needed. Filtering aliased samples afterwards cannot generally recover the original signal.
+- Moving averages trade noise reduction for delay. Median filters target isolated impulses. Validity gates reject implausible data but may discard real events or hold stale outputs.
 
-| Resolution | Raw codes observed (min … max) | Distinct steps | Step size | Theory: `Vref / 2ⁿ` | Difference / note |
-|---|---|---|---|---|---|
-| 12 bit | | | | | |
-| 10 bit | | | | | |
-| 8 bit | | | | | |
+**Deeper question:** high resolution can coexist with poor accuracy because code spacing does not remove ADC gain/offset/nonlinearity, divider tolerances, supply drift or sensor bias. In the potentiometer experiment, compare the ADC conversion stage against the DMM before assigning a cause. No particular fault has been observed yet.
 
-**Multimeter cross-check:**
+## Things I searched — actual student log, TODO
 
-| Pot position | Multimeter reading | MCU reading | Offset / gain error |
+Do not list proposed searches as completed searches. Candidate terms: ADC attenuation, input pull-up, contact bounce, median filter, aliasing.
+
+| Actual search term / date | What I found | Source URL | My explanation |
 |---|---|---|---|
-| | | | |
-| | | | |
+| TODO | TODO | TODO | TODO |
 
-**Where the flat / erratic regions were:** *(note the voltage below which and above which the
-readings became unreliable — the classic ESP32 board is most linear roughly between 0.15 V and
-2.9 V, so I expect trouble near both ends)*
+## Remarkable things — candidate discussion prompts
 
-### LDR: the analog light sensor
+These are draft observations to consider, not reported personal discoveries:
 
-Divider: 3.3 V → LDR → measurement node → 10 kΩ → GND *(or the swapped orientation)*
+- More bits do not guarantee less bias.
+- A very smooth gated plot can hide rejected real changes.
+- Raw button transitions count both press and release; they are not the same as presses.
+- A slow manual ADC sweep need not observe every theoretical code.
 
-`R_LDR = R_fixed · (Vref − Vout) / Vout`
+TODO: record my actual surprise, counterexample or corrected misconception and its source.
 
-| Condition | Raw code (repeat 1) | Raw code (repeat 2) | Raw code (repeat 3) | Voltage | Approx. R_LDR |
-|---|---|---|---|---|---|
-| Dark (covered) | | | | | |
-| Shade | | | | | |
-| Bright (room / torch) | | | | | |
+## LLM Q&A — this preparation session
 
-**The one worked example of the resistance calculation, with my assumptions:**
+Prompt (summary of the student's actual request): prepare ESP32 Task 1–5 examples, theory and blank records aligned with official Module 01, without fabricating hardware results.
 
-**Repeatability note:**
+Answer summary: independent sketches were drafted for LED/button, serial timing, ADC, LDR and filters. Ideal values, API estimates and independent reference readings are separated. At that preparation stage, only the initial serial test had hardware evidence; later Task 1–4 observations are linked from the [current module guide](README.md).
 
-**Limitations:** LDRs are slow, non-linear and temperature dependent — note where I saw this.
+Verification: teacher task text, Espressif documentation and local Core 3.3.12 APIs were checked; see [software validation](validation.md). **Theoretical understanding and pod validation remain TODO. Later hardware observations do not by themselves complete this study log; independent component/voltage checks are still pending.** No claim that an LLM answer was confirmed by a new hardware experiment.
 
-### Filters: average, median, cutoff
-
-Comparing four treatments of the same noisy signal.
-
-| Treatment | Window / parameter | What it fixes | What it costs (lag / latency) |
+| Additional actual prompt | 2–3 line answer summary | Verification performed and evidence | Wrong / vague / overconfident claims |
 |---|---|---|---|
-| Raw | — | nothing | — |
-| Moving average | N = 5 / 10 / 20 | | output settles in about N samples, group delay ≈ (N−1)/2 samples |
-| Median | N = | | |
-| Cutoff (validity gate + low-pass) | | | |
+| TODO | TODO | TODO; distinguish planned checks from completed checks | TODO |
 
-**The deliberate spike experiment:** *(a single spike — covering the LDR, tapping the pot — how did
-the mean and the median each respond?)*
+## Two explanations/diagrams to review and select
 
-**Optional, if I got to it:** hysteresis / dead-zone behaviour, and one low-pass or high-pass result.
+1. [Official Module 01, “The chain you must always be able to draw”](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/01-foundations-measurement-and-sensor-chain.md#the-chain-you-must-always-be-able-to-draw): selected in this draft because it separates transduction, conditioning, conversion and system use. TODO: student explanation of what it taught me.
+2. [Espressif ADC API](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html): selected in this draft because raw counts, millivolts, resolution and attenuation have different meanings. TODO: student explanation and comparison with our board.
 
----
+These are preparation candidates, not claimed jointly selected best sources.
 
-## Task B — Agreed learning (pod discussion)
+## Agreed learning (pod discussion)
 
-Discussed with pod: **«neighbouring pod's names»**
+**TODO — no discussion or agreement is claimed.**
 
-### The 3–5 most noteworthy points
+- Actual date and my pod / neighbouring pod members: TODO.
+- Explain our chain and logs to each other; questions and gaps found: TODO.
+- 3–5 points we jointly stand behind: TODO.
+- What I changed after the discussion: TODO.
+- Shared artefact and contributors: TODO.
+- Actual course Discord post link and one-sentence selection reason: TODO.
 
-1.
-2.
-3.
-
-### The learning we jointly stand behind
-
-> *For example: "resolution is not accuracy."*
-
-### What I changed in this log after talking to the other pod
-
-### Our shared artefact
-
-- **What it is:** *(the best diagram, a measurement table, or a new sketch the two pods made together)*
-- **Posted in the course Discord:** *(yes / link)*
-- **Why we chose it, in one sentence:**
+Do not fill this section from AI-generated imagined conversations.

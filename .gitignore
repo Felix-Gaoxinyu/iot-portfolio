@@ -5,3 +5,6 @@ tools/guide.txt
 # Capture scratch / diagnostics
 .scratch/
 *.log
+
+# Local software installers (large binaries, never commit)
+tools/installers/
