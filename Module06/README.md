@@ -23,13 +23,30 @@
 
 [Write this in your own words after completing or reviewing the work. Describe what you learned, what challenged you, and what you would change.]
 
+
 ---
 
-## Shared pod reference
+## Shared pod and reference record
 
-The detailed Module 06 task reports, source projects, and evidence currently available for reference are in [Mei Zhengyong's Module06 folder](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module06). They are attributed reference material, not evidence of my individual work. Check with the original author and retain attribution when reusing any material; replace links below with my own work as it is completed.
+## Bench-to-installation map
 
-- [Task 1 — Panel](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module06/task1-panel)
-- [Task 2 — Breathe](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module06/task2-breathe)
-- [Task 3 — Play](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module06/task3-play)
-- [Official Module 6 task brief](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/06-led-animation-sound-and-installations.md)
+| Stage | Report | Available record | Still open |
+|---|---|---|---|
+| Matrix timing and power | [Task 1](task1-panel/README.md) | LudwigMo reference measurements and pattern photos | Felix's own power ceiling and signal checks |
+| Sensor-driven animation | [Task 2](task2-breathe/README.md) | Sound/breathing source and partner video | Actual hue redraw and Felix's interaction evidence |
+| Pocket runner | [Task 3](task3-play/README.md) | Mei's two-board game, photos and 8.7 s video | Full 30 s jump/reset demonstration; Felix's contribution |
+
+This arrangement follows the experiment's progression: establish a stable output,
+add sensor input, then turn the combination into a small installation. The detailed
+pages separate configuration, evidence and interpretation rather than adopting
+another student's first-person narrative.
+
+The 48/255 runner limit, the 191/255 reference white screen and the 96/255 sound
+cap belong to different programs. They are not interchangeable operating limits.
+
+- [Study notes and remaining evidence](study-log.md)
+- [Attribution, copied-image hashes and original code links](SOURCES.md)
+
+Documentation adapted with AI assistance from attributed source records. No new
+build, flash or experiment was performed. Code and videos stay linked in the
+source repository, following this portfolio's Markdown-and-images convention.
