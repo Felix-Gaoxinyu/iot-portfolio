@@ -14,14 +14,9 @@
 
 ### My contribution
 
-- **Tasks I personally built or ran:** [add the tasks and date]
-- **My role in the shared pod work:** [describe your actual contribution]
-- **My own measurements and evidence:** [link your own data, photographs, recordings, and code]
-- **Unverified or not yet completed:** [list what still needs testing]
+My main responsibilities in the shared lab work were wiring the circuits and measuring circuit voltages and currents.
 
-### My reflection
-
-[Write this in your own words after completing or reviewing the work. Include what you learned about actuator control and what you would improve.]
+Mei Zhengyong's portfolio contains the motor, servo, stepper and distance-controlled servo reports, source projects and evidence. [Mei Zhengyong's Module 7 portfolio](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module07).
 
 ---
 
@@ -34,3 +29,7 @@ The detailed Module 07 task reports, source projects, and evidence currently ava
 - [Task 1 — Stepper motor](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module07/task1-stepper)
 - [Task 2 — Distance-controlled servo](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module07/task2-distance-servo)
 - [Official Module 7 task brief](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/07-motors-and-motion-actuators.md)
+
+## My reflection
+
+[Write this in your own words after completing or reviewing the work. Include what you learned about actuator control and what you would improve.]
