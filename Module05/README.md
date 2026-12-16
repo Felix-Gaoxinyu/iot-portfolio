@@ -29,30 +29,9 @@ Lines marked `[to confirm]` are facts only I can supply.
 
 ### My contribution
 
-- `[to confirm]` Which of Tasks 1–3 I built and flashed myself, and on which board.
-- `[to confirm]` Whether I contributed the `R G B` REPL command handling, the strip indexing commands,
-  or the power table — and which parts I only reviewed.
-- `[to confirm]` My part in Task 4 (sharing the repository), including any documentation I wrote.
-- The three circuits are Mei's bench work in the pod record; I do not re-label them.
+My main responsibilities in the shared lab work were wiring the circuits and measuring circuit voltages and currents.
 
-### My reflection
-
-*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
-
-The power budget taught me the most, because the comfortable number turned out to be an assumption.
-60 mA per pixel is a worst-case datasheet figure used for budgeting, not a current anyone measured
-here, so the "strip needs 480 mA" statement is a design guard rail and not a measurement. The same
-care appears with `LUMINANCE`: the photographed run used 96, the source was deliberately kept at 80,
-and the honest thing to record is that the source constant wins and the photograph is evidence of a
-different configuration. I would previously have trusted the screenshot.
-
-The GPIO13 reuse is the other thing I will carry forward. One pin drives a single LED, then the red
-channel of an RGB LED, then the data line of a 5 V strip — three circuits that must never be treated as
-concurrent loads. A pin number in a course handout is a suggestion about function, not a promise about
-the board: GPIO16 is not even broken out here, which is why the documented pin differs from the course
-default.
-
-`[to confirm]` Add which task I actually handled and one measurement I would now insist on taking.
+Mei Zhengyong documented the LED, RGB LED and WS2812B strip experiments, including the source projects and evidence. [Mei Zhengyong's Module 5 portfolio](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module05).
 
 ---
 
@@ -358,3 +337,22 @@ no relocation or replacement of earlier evidence was necessary.
 | Portfolio commit and push | Included in this Task 4 update; use Git history for the exact commit. |
 | Repo URL in Study log | Recorded below. |
 | Discord post | **Pending external evidence**; no post or peer confirmation supplied or created. |
+
+## My reflection
+
+*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
+
+The power budget taught me the most, because the comfortable number turned out to be an assumption.
+60 mA per pixel is a worst-case datasheet figure used for budgeting, not a current anyone measured
+here, so the "strip needs 480 mA" statement is a design guard rail and not a measurement. The same
+care appears with `LUMINANCE`: the photographed run used 96, the source was deliberately kept at 80,
+and the honest thing to record is that the source constant wins and the photograph is evidence of a
+different configuration. I would previously have trusted the screenshot.
+
+The GPIO13 reuse is the other thing I will carry forward. One pin drives a single LED, then the red
+channel of an RGB LED, then the data line of a 5 V strip — three circuits that must never be treated as
+concurrent loads. A pin number in a course handout is a suggestion about function, not a promise about
+the board: GPIO16 is not even broken out here, which is why the documented pin differs from the course
+default.
+
+`[to confirm]` Add which task I actually handled and one measurement I would now insist on taking.

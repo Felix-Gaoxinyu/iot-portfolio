@@ -53,12 +53,6 @@ This row follows all nine suggested course columns. The existing [CAN profile](b
 
 [Verified CAN sources and qualifications](can-technical-notes.md). A passive/listen-only peer does not supply normal CAN ACK. No motor controller, CAN cable performance or classroom test is claimed.
 
-## What Surprised Me — Proposed English Reflection for Student Review
-
-**Draft wording only:** the following is an AI-assisted reflection prepared at the student's request. Review and personalize it before presenting it as a personal learning experience; it is not evidence that a discussion has occurred.
-
-> What surprised me is that differential wiring alone does not determine how a bus is shared. RS-485 needs a higher-level rule to decide who may transmit, whereas CAN includes priority arbitration. I also found the distinction between a CAN message identifier and an I2C device address useful: they solve different problems. This makes me want to check both the physical layer and the protocol before choosing a bus for a sensor or motor-control system.
-
 ## Class Contributions — Pending Classroom Activity
 
 The numbered answers above are prepared research responses for all six discussion themes, not a record of a class vote. Take the CAN row to class, compare it against the actual shared artefact and revise it only using real feedback.
@@ -68,3 +62,9 @@ The numbered answers above are prepared research responses for all six discussio
 | Pending | Pending | Pending classroom contribution; prepared row above | Pending | Pending |
 
 Completed preparation: CAN row, comparison research and proposed discussion answers. Still required: actual shared table/link or screenshot, actual Pod 4 contribution, and a student-confirmed personal surprise note. No class outcome or individual contribution is fabricated.
+
+## What Surprised Me — Proposed English Reflection for Student Review
+
+**Draft wording only:** the following is an AI-assisted reflection prepared at the student's request. Review and personalize it before presenting it as a personal learning experience; it is not evidence that a discussion has occurred.
+
+> What surprised me is that differential wiring alone does not determine how a bus is shared. RS-485 needs a higher-level rule to decide who may transmit, whereas CAN includes priority arbitration. I also found the distinction between a CAN message identifier and an I2C device address useful: they solve different problems. This makes me want to check both the physical layer and the protocol before choosing a bus for a sensor or motor-control system.

@@ -29,34 +29,9 @@ pre-filled with an assumption.
 
 ### My contribution
 
-The pod repository lists me as the second group member but leaves a `Felix's actual contribution:`
-field open in its Module 02 records, so it never states what I did. I therefore record my part
-explicitly here instead of implying authorship of the whole module:
+My main responsibilities in the shared lab work were wiring the circuits and measuring circuit voltages and currents.
 
-- `[to confirm]` Which of Tasks 1–5 I wired and ran myself, and on which date.
-- `[to confirm]` Which reports I checked against the photographs myself, versus only read.
-- My confirmed individual work in this pod is the **Module 02 / Pod 4 — CAN** preparation, documented
-  in [Module 02](../Module02/README.md#my-personal-record).
-- `[to confirm]` Anything else I contributed: an extra measurement, a correction, or a question that
-  changed how a task was done.
-
-### My reflection
-
-*Draft written from this module's own records. Rewrite it in your own voice before submitting — the
-reflection has to be yours.*
-
-The ADC task changed how I read a sensor value. Seeing 0–1023 and 0–4095 for the same potentiometer
-makes the resolution obvious, but the report is careful that the voltage column is an ideal model
-while the millivolt column comes from the ESP32 API, not from a multimeter. So a finer code step is
-not the same as a better measurement, and I now ask which link of the chain a number came from before
-I trust it.
-
-The debounce counters made a second point a diagram would have hidden: 93 raw presses against 39
-accepted ones shows the bounce in the numbers. The 30 ms window does not make the button clean, it
-defines which edges the program agrees to believe — the time constant is a design decision, not a
-cleanup step.
-
-`[to confirm]` Add one thing that surprised me in the lab and one thing I would do differently.
+Mei Zhengyong documented the shared experiments, including the Arduino sketches and bench evidence. [Mei Zhengyong's Module 1 portfolio](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module01).
 
 ---
 
@@ -132,7 +107,7 @@ The real ambient/brighter/covered screenshots support qualitative response. Nomi
 | Task B | [Pod discussion section](study-log.md#agreed-learning-pod-discussion) | TODO actual discussion, agreed points and sharing |
 | Task 6 | [VL53L0X signal chain](task06-chain.md) | Literature-based draft; no sensor build claimed |
 | Task 7 / stretch tasks | [ADC follow-up](records/task03-adc.md) | Optional; not demonstrated |
-| Reflection | [My reflection](#my-reflection) | Written by me, above on this page |
+| Reflection | [My reflection](#my-reflection) | At the end of this page |
 | Module 02 | [Module entry](../Module02/README.md) | Pending |
 
 ## Running the Arduino Examples
@@ -140,3 +115,21 @@ The real ambient/brighter/covered screenshots support qualitative response. Nomi
 Open one same-name sketch folder at a time. Target: classic ESP32 / **ESP32 Dev Module**, Espressif Core **3.3.12**; serial 115200 baud (COM3 was used in the supplied evidence). No third-party libraries are required. Confirm physical pins and components before rewiring. The source filenames are intentionally preserved.
 
 [Code index](code/README.md) · [Validation record](validation.md). Blank tables mean unmeasured, never zero. Reports distinguish commanded GPIO states, ideal calculations, API estimates and independent measurements.
+
+## My reflection
+
+*Draft written from this module's own records. Rewrite it in your own voice before submitting — the
+reflection has to be yours.*
+
+The ADC task changed how I read a sensor value. Seeing 0–1023 and 0–4095 for the same potentiometer
+makes the resolution obvious, but the report is careful that the voltage column is an ideal model
+while the millivolt column comes from the ESP32 API, not from a multimeter. So a finer code step is
+not the same as a better measurement, and I now ask which link of the chain a number came from before
+I trust it.
+
+The debounce counters made a second point a diagram would have hidden: 93 raw presses against 39
+accepted ones shows the bounce in the numbers. The 30 ms window does not make the button clean, it
+defines which edges the program agrees to believe — the time constant is a design decision, not a
+cleanup step.
+
+`[to confirm]` Add one thing that surprised me in the lab and one thing I would do differently.
