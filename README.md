@@ -7,7 +7,7 @@ HSBI, WS 2026/27. Instructor: Ulrich Norbisrath (Ulno).
 **Pod partner:** Mei Zhengyong, 50279940 — [@SuYLanM](https://github.com/SuYLanM), shared pod
 repository: [SuYLanM/-iot-portfolio-mei-zhengyong](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong)
 
-**Team final project repository:** «to fill in» — the 4–6 person project team is not formed yet.
+**Team final project:** [Motion Pool materials](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module08/submission) and [my Module 08 record](Module08/README.md).
 
 ## How this portfolio is organised
 
@@ -47,6 +47,8 @@ earlier contents of this repository (my own Module 1, Module 2 and Module 5 note
 source of truth instead of two partially overlapping ones.
 
 ## Modules
+
+- [Module 8 — Motion Pool final project](Module08/README.md) — my wiring, fault diagnosis, timing and six-axis cue verification.
 
 - [Module 1 — Foundations: electronics, Arduino and measurement](Module01/README.md) — LED, button
   debouncing, ADC, LDR, digital filtering, with the reports, sketches and photographs as shared pod
