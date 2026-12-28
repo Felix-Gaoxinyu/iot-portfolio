@@ -14,14 +14,9 @@
 
 ### My contribution
 
-- **Tasks I personally built or ran:** [add the tasks and date]
-- **My role in the shared pod work:** [describe what you personally did; do not infer this from another student's report]
-- **My evidence:** [link only to your own photos, recordings, measurements, or code]
-- **Unverified or not yet completed:** [list tests and evidence still needed]
+My main responsibilities in the shared lab work were wiring the circuits and measuring circuit voltages and currents.
 
-### My reflection
-
-[Write this in your own words after completing or reviewing the work. Describe what you learned, what challenged you, and what you would change.]
+Mei Zhengyong's portfolio contains the panel, breathing animation and play task reports, source projects and evidence. [Mei Zhengyong's Module 6 portfolio](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module06).
 
 ---
 
@@ -33,3 +28,7 @@ The detailed Module 06 task reports, source projects, and evidence currently ava
 - [Task 2 — Breathe](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module06/task2-breathe)
 - [Task 3 — Play](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module06/task3-play)
 - [Official Module 6 task brief](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/06-led-animation-sound-and-installations.md)
+
+## My reflection
+
+[Write this in your own words after completing or reviewing the work. Describe what you learned, what challenged you, and what you would change.]

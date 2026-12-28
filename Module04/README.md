@@ -30,27 +30,9 @@ I can supply.
 
 ### My contribution
 
-- `[to confirm]` Whether I took part in the conductive, capacitive or IMU experiments, and which.
-- `[to confirm]` My part in the tank decision sheet in Section 6 — a proposal, a review, or nothing.
-- Sections 4–6 are LudwigMo's. I keep his name on them; I do not adopt them as my own result.
+My main responsibilities in the shared lab work were wiring the circuits and measuring circuit voltages and currents.
 
-### My reflection
-
-*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
-
-The conductive-versus-capacitive comparison is the part I found genuinely instructive, because the two
-sensors disagree in a useful way. The conductive probe gave a crisp digital answer — clearly air
-(4095) or clearly water — but its analog values were not monotonic with depth and the wet coding
-overlapped between first contact and 2 cm. It is a fine float switch and a bad ruler. The capacitive
-probe measures the dielectric instead, which is why it can be continuous, and also why it drifts when
-the environment changes rather than when the water does.
-
-What I take from the tank decision sheet is a habit rather than a part number: choose the sensor from
-the decision that has to be made, and give every tank an independent alarm. A level sensor that fails
-quietly is worse than no sensor, so redundancy belongs in the design, not in the calibration.
-
-`[to confirm]` Add which experiment I actually handled, and one point where I would have chosen a
-different sensor than the sheet does.
+Mei Zhengyong contributed the sketches, acquisition records and reports for Tasks 1–3. The material in Sections 4–6 is credited to [LudwigMo](https://github.com/LudwigMo/sensorik-aktorik-portfolio/tree/a91cfa6491b854ff9ea7858242c6c1142b48ca65/Module04). [Mei Zhengyong's Module 4 portfolio](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module04).
 
 ---
 
@@ -197,3 +179,21 @@ The portfolio demonstrates binary water detection and six-axis motion logging. A
 - Sections 4–6 retain LudwigMo’s original text, reported results, sketches, and images in the partner archive, including the source license. Measurements and recommendations there are credited to LudwigMo. No standalone partner CSV was supplied for these sections. [Partner reference and license](partner_reference/README.md)
 - The ultrasonic setup photos come from LudwigMo’s Sections 2 and 3 and are reproduced as supporting evidence for the tank decision. Mei’s original cup photograph and wiring close-up accompany Task 2. [Partner calibration and disturbance tests](https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/a91cfa6491b854ff9ea7858242c6c1142b48ca65/Module04/README.md#2-volume-calibration-and-validation)
 - The course workbook defines the learning goals and the joint decision sheet and demonstration deliverables. [HSBI Module 4 workbook](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/04-liquid-measurement-and-sensor-selection.md)
+
+## My reflection
+
+*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
+
+The conductive-versus-capacitive comparison is the part I found genuinely instructive, because the two
+sensors disagree in a useful way. The conductive probe gave a crisp digital answer — clearly air
+(4095) or clearly water — but its analog values were not monotonic with depth and the wet coding
+overlapped between first contact and 2 cm. It is a fine float switch and a bad ruler. The capacitive
+probe measures the dielectric instead, which is why it can be continuous, and also why it drifts when
+the environment changes rather than when the water does.
+
+What I take from the tank decision sheet is a habit rather than a part number: choose the sensor from
+the decision that has to be made, and give every tank an independent alarm. A level sensor that fails
+quietly is worse than no sensor, so redundancy belongs in the design, not in the calibration.
+
+`[to confirm]` Add which experiment I actually handled, and one point where I would have chosen a
+different sensor than the sheet does.

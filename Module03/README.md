@@ -28,34 +28,9 @@ Lines marked `[to confirm]` are facts only I can supply.
 
 ### My contribution
 
-The pod repository attributes Tasks 1–6 explicitly to Mei, and marks each member's personal
-interpretation, the shared log-keeper role and the peer review as still pending. So:
+My main responsibilities in the shared lab work were wiring the circuits and measuring circuit voltages and currents.
 
-- `[to confirm]` Which of the Tasks 1–6 measurements I ran or repeated myself, and when.
-- `[to confirm]` Whether I reviewed the uncertainty budget or the calibration fits, and what I
-  disagreed with.
-- `[to confirm]` My note in the shared study log for Task A and the Task B pod exchange, if any.
-- Everything in this module that I did not do stays attributed to Mei; I am not re-labelling her bench
-  work as mine.
-
-### My reflection
-
-*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
-
-The calibration result is the one I keep coming back to. The two-point correction cut the held-out
-voltage error from +27.560 mV to +12.994 mV — real progress — yet the conditional random budget came
-out at 3.552 mV, four times smaller than the error that remained. That gap says the residual is
-dominated by something the budget does not model: reference accuracy, timing, or the measurement model
-itself. The tempting response, filtering harder, would have hidden the discrepancy rather than fixed
-it. Before this I assumed noise was the thing to beat; now I check whether the error is even random.
-
-Two smaller lessons. The LDR readings were non-monotonic at intermediate distances and the manual card
-sweep produced a directional gap, so geometry, settling time and illumination history leak into a
-transfer function that looks clean once it is plotted as a straight line. And the DS18B20 returned
-stable repeated codes while no independent reference near 2 °C existed — a probe can be perfectly
-repeatable and still tell me nothing certain about the frost threshold.
-
-`[to confirm]` Add which of these conclusions I reached myself and which I only read.
+Mei Zhengyong documented the shared measurement series, calibration analyses and uncertainty budget. [Mei Zhengyong's Module 3 portfolio](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module03).
 
 ---
 
@@ -142,16 +117,6 @@ Shared pod log keeper and link from the other member's portfolio — Pending.
 
 These additions summarize the recorded analysis. Each member's personal interpretation, shared log-keeper assignment, peer review, agreed learning and Discord artefact remain pending.
 
-### Evidence-based reflection notes for student review
-
-The ADC calibration reduced the held-out error but left a 12.994 mV discrepancy. The Task 6 conditional random budget was smaller than that discrepancy. This supports checking the reference, timing and measurement model before relying on extra smoothing to improve accuracy. The original photo mismatch also shows why a photograph and a contemporaneous paired reference need distinct labels.
-
-LDR values were non-monotonic at some intermediate distances, and the manual up/down card sequence gave a directional gap. Together they show that repeatable geometry, settling time and illumination history matter when interpreting the transfer model. The current evidence cannot isolate static hysteresis.
-
-The temperature probe gave fresh conversions and visible resolution-dependent code steps. Its repeated stable codes do not establish the true temperature. A reference near the frost threshold is still needed. In the ADC filter replay, EMA reduced SD most strongly and delayed the real transition most. A decision should account for both effects.
-
-These are retrospective conclusions from archived records. Each member's own experience and agreed learning are awaiting confirmation.
-
 ### Sources, lookup topics and verification
 
 | Lookup topic | Documented finding | Source and verification |
@@ -176,3 +141,32 @@ These are retrospective conclusions from archived records. Each member's own exp
 - **Which seasonal effects were measured?** Short-run noise, response, repeatability and held-out calibration errors were observed. Seasonal drift, installation and environmental dependence were not bounded.
 
 These are document-based draft answers. Instructor mini checks and personal or joint confirmation remain pending.
+
+## My reflection
+
+*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
+
+The calibration result is the one I keep coming back to. The two-point correction cut the held-out
+voltage error from +27.560 mV to +12.994 mV — real progress — yet the conditional random budget came
+out at 3.552 mV, four times smaller than the error that remained. That gap says the residual is
+dominated by something the budget does not model: reference accuracy, timing, or the measurement model
+itself. The tempting response, filtering harder, would have hidden the discrepancy rather than fixed
+it. Before this I assumed noise was the thing to beat; now I check whether the error is even random.
+
+Two smaller lessons. The LDR readings were non-monotonic at intermediate distances and the manual card
+sweep produced a directional gap, so geometry, settling time and illumination history leak into a
+transfer function that looks clean once it is plotted as a straight line. And the DS18B20 returned
+stable repeated codes while no independent reference near 2 °C existed — a probe can be perfectly
+repeatable and still tell me nothing certain about the frost threshold.
+
+`[to confirm]` Add which of these conclusions I reached myself and which I only read.
+
+### Evidence-based reflection notes for student review
+
+The ADC calibration reduced the held-out error but left a 12.994 mV discrepancy. The Task 6 conditional random budget was smaller than that discrepancy. This supports checking the reference, timing and measurement model before relying on extra smoothing to improve accuracy. The original photo mismatch also shows why a photograph and a contemporaneous paired reference need distinct labels.
+
+LDR values were non-monotonic at some intermediate distances, and the manual up/down card sequence gave a directional gap. Together they show that repeatable geometry, settling time and illumination history matter when interpreting the transfer model. The current evidence cannot isolate static hysteresis.
+
+The temperature probe gave fresh conversions and visible resolution-dependent code steps. Its repeated stable codes do not establish the true temperature. A reference near the frost threshold is still needed. In the ADC filter replay, EMA reduced SD most strongly and delayed the real transition most. A decision should account for both effects.
+
+These are retrospective conclusions from archived records. Each member's own experience and agreed learning are awaiting confirmation.

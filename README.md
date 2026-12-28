@@ -19,26 +19,24 @@ Every module page opens with a section **"My personal record"** containing:
 
 - **My learning goals** — what I wanted to get out of that module, in my own words.
 - **My contribution** — what I actually did, stated separately from what my partner did.
-- **My reflection** — what I learned, written by me.
 
 After a horizontal rule, the page continues with the **shared pod record** (reports, Arduino sources,
 captures and photographs), copied unchanged from the pod repository and attributed to its author.
-Nothing in the shared part is presented as my individual measurement unless the module page says so.
+Each module ends with **My reflection**. The module pages retain the source links for the shared evidence.
 
-> **Status of the personal parts.** The module pages are complete in structure. Facts that only I can
-> supply are marked `[to confirm]` rather than pre-filled with a guess — mainly which tasks I ran
-> myself versus reviewed, and the dates. The reflections are drafts written from each module's own
-> records and still need my own wording. These markers are the one thing still owed before submission.
+My main responsibilities in the shared lab work were wiring circuits and measuring voltage and current. The module pages describe this role and credit the collaborators for their reports and other documented work.
 
 ## Individual contribution at a glance
 
 | Module | Shared pod work (attributed to Mei Zhengyong) | My personal part | Page |
 |---|---|---|---|
-| 1 — Foundations: electronics, Arduino, measurement | LED, button debounce, potentiometer ADC, LDR and filter sketches with hardware evidence | Goals, contribution and reflection; my part in the bench work is `[to confirm]` | [Module 1](Module01/README.md#my-personal-record) |
-| 2 — Buses, I2C and sensor addressing | I2C scanner, register reading, two devices, address conflict, logic-analyser captures | **Pod 4 — CAN bus selection**, named co-author of the CAN profile and co-speaker in the prepared pitch | [Module 2](Module02/README.md#my-personal-record) |
-| 3 — Sensor characterization, calibration, uncertainty | LDR and DS18B20 characterization, calibration fits, repeatability, noise and uncertainty budget | Goals, contribution and reflection; peer review of the fits is `[to confirm]` | [Module 3](Module03/README.md#my-personal-record) |
-| 4 — Liquid measurement and sensor selection | Conductive and capacitive level, six-axis IMU (Sections 1–3) | Goals and reflection; Sections 4–6 are LudwigMo's material from another pod and stay attributed to him | [Module 4](Module04/README.md#my-personal-record) |
-| 5 — LEDs and light as output | PWM fade, RGB `R G B` REPL, 8-pixel WS2812B strip on real hardware | Goals and reflection; which tasks I flashed is `[to confirm]` | [Module 5](Module05/README.md#my-personal-record) |
+| 1 — Foundations: electronics, Arduino, measurement | LED, button debounce, potentiometer ADC, LDR and filter sketches with hardware evidence | Wiring and circuit voltage and current measurement | [Module 1](Module01/README.md#my-personal-record) |
+| 2 — Buses, I2C and sensor addressing | I2C scanner, register reading, two devices, address conflict, logic-analyser captures | Wiring and circuit voltage and current measurement, plus CAN profile and pitch preparation | [Module 2](Module02/README.md#my-personal-record) |
+| 3 — Sensor characterization, calibration, uncertainty | LDR and DS18B20 characterization, calibration fits, repeatability, noise and uncertainty budget | Wiring and circuit voltage and current measurement | [Module 3](Module03/README.md#my-personal-record) |
+| 4 — Liquid measurement and sensor selection | Conductive and capacitive level, six-axis IMU (Sections 1–3) | Wiring and circuit voltage and current measurement | [Module 4](Module04/README.md#my-personal-record) |
+| 5 — LEDs and light as output | PWM fade, RGB `R G B` REPL, 8-pixel WS2812B strip on real hardware | Wiring and circuit voltage and current measurement | [Module 5](Module05/README.md#my-personal-record) |
+| 6 | LED panel, breathing animation and play task reports | Wiring and circuit voltage and current measurement | [Module 6](Module06/README.md#my-contribution) |
+| 7 | Motor, servo, stepper and distance-controlled servo reports | Wiring and circuit voltage and current measurement | [Module 7](Module07/README.md#my-contribution) |
 | 0 — Pre-study | — | **Entirely my own work**, retained from my first submission | [Pre-study](pre-study/README.md) |
 
 The pre-study is the one part of this repository that was mine from the start and is unchanged. The

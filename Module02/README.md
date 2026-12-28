@@ -28,35 +28,9 @@ Lines marked `[to confirm]` are facts only I can supply.
 
 ### My contribution
 
-- I am named as co-author on the pod's CAN profile
-  ([`bus-can.md`](bus-can.md)) and as co-speaker in the prepared
-  classroom pitch — [`can-pitch.md`](can-pitch.md) opens with "we are Mei Zhengyong and Felix, and our
-  group selected CAN".
-- `[to confirm]` Which parts of `bus-can.md` and the CAN row of the
-  [bus comparison](bus-comparison.md) I wrote, and which I reviewed.
-- `[to confirm]` Whether I delivered part of the pitch and on what date.
-- `[to confirm]` My part in Tasks 4–8 (I2C study, scanner, register reading, two devices, conflict).
-- The pod repository leaves `Felix's actual contribution:` open in
-  [`evidence/task02-can-test-record.md`](evidence/task02-can-test-record.md) and
-  [`evidence/task09-logic-analyzer-record.md`](evidence/task09-logic-analyzer-record.md). I fill those
-  in only once I have actually done the step, and not before.
+My main responsibilities in the shared lab work were wiring the circuits and measuring circuit voltages and currents.
 
-### My reflection
-
-*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
-
-I2C is presented as the easy bus — two wires, a pull-up, done. The scanner evidence is what shows the
-trap: five sweeps before and four sweeps after a change on SDA, {0x27} then nothing, 112 NACKs and
-zero errors. A NACK is an answer from the bus, and an empty scan is a real result rather than a broken
-tool. The same distinction runs through the Task 9 captures: the analyser can be working perfectly
-while no sensor ever speaks, so "the instrument is verified" and "the sensor is verified" are two
-different claims that I would probably have merged before this module.
-
-For Pod 4 I would defend CAN over I2C for anything with several talkers in a noisy place — the
-differential pair and arbitration are exactly what a 100 kHz classroom bench demo hides. But CAN is a
-poor fit for a single sensor two centimetres from the MCU, which is where I2C belongs.
-
-`[to confirm]` Add what actually happened in the classroom exchange and one thing I got wrong.
+Mei Zhengyong documented the shared I2C and logic-analyser work. I am also listed as a co-author of the [CAN profile](bus-can.md) and a co-speaker in the [prepared pitch](can-pitch.md). [Mei Zhengyong's Module 2 portfolio](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module02).
 
 ---
 
@@ -119,3 +93,20 @@ The original required English output filenames are retained. Task 2 now uses **b
 6. Complete personal/pod understanding, neighbouring-pod discussion and real Discord sharing. Optional Task 10 follows working instrumentation.
 
 Existing Module 01, Module 0 and Reflection material remain intact in the pod repository. The original Module 02 template is historical material there, not completed evidence.
+
+## My reflection
+
+*Draft written from this module's own records. Rewrite it in your own voice before submitting.*
+
+I2C is presented as the easy bus — two wires, a pull-up, done. The scanner evidence is what shows the
+trap: five sweeps before and four sweeps after a change on SDA, {0x27} then nothing, 112 NACKs and
+zero errors. A NACK is an answer from the bus, and an empty scan is a real result rather than a broken
+tool. The same distinction runs through the Task 9 captures: the analyser can be working perfectly
+while no sensor ever speaks, so "the instrument is verified" and "the sensor is verified" are two
+different claims that I would probably have merged before this module.
+
+For Pod 4 I would defend CAN over I2C for anything with several talkers in a noisy place — the
+differential pair and arbitration are exactly what a 100 kHz classroom bench demo hides. But CAN is a
+poor fit for a single sensor two centimetres from the MCU, which is where I2C belongs.
+
+`[to confirm]` Add what actually happened in the classroom exchange and one thing I got wrong.
