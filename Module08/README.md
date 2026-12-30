@@ -10,7 +10,7 @@ I am Gao Xinyu (Felix). Motion Pool was our shared final project. We wanted a pl
 - **Fault diagnosis and timing.** I helped diagnose the controller during the transition from wired bench bring-up to wireless play. In the final setup, the StickS3 runs from its battery, sends sensor frames to the MiniKit by ESP-NOW, and receives application acknowledgements. The MiniKit keeps a USB serial link to the laptop. For timing diagnosis I looked at individual stages, including radio reception, bridge dispatch, browser acknowledgement, and the game state update. We identified game animation and update scheduling as separate sources of delay.
 - **Six-axis orientation and direction checks.** I worked on mapping the BMI270 axes to the mounted cue. We compared static samples, left and right rotations, shaft twist, and controlled forward movement. A twist exercise showed a dominant GY response of about 161 °/s. A forward trial showed acceleration increasing along positive Y and reversing during braking. These checks established the direction for that mount. Absolute angular error and calibration across multiple inclinations remain open.
 
-The source and presentation are shared team artifacts. [Mei Zhengyong](https://github.com/SuYLanM) documents his software implementation, browser debugging, and presentation work in his [individual portfolio entry](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/blob/main/Module08/submission/Motion-Pool-Individual-Portfolio.md).
+The source and presentation are shared team artifacts. [Mei Zhengyong](https://github.com/SuYLanM) documents his software implementation, browser debugging, and presentation work in his [individual portfolio entry](https://github.com/SuYLanM/Motion-Pool/blob/main/submission/Motion-Pool-Individual-Portfolio.md).
 
 ### Architecture and safe state
 
@@ -30,7 +30,7 @@ The accelerometer gives a gravity reference when the cue is still. Once the cue 
 
 ### Study log and evidence
 
-Our acceptance checks were that rotating the physical cue moves the virtual aim, a forward stroke can produce one shot, and disconnecting or restarting the controller produces no unintended shot. The [shared project submission](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module08/submission) contains the source, system boundary, slide deck and demo. The [stroke data archive](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/blob/main/Module08/submission/Motion-Pool-Stroke-Detection-Data.zip) contains the raw IMU windows and the known early trigger. These are shared team records. The course requirements come from [Module 8](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/08-final-project.md).
+Our acceptance checks were that rotating the physical cue moves the virtual aim, a forward stroke can produce one shot, and disconnecting or restarting the controller produces no unintended shot. The [shared project submission](https://github.com/SuYLanM/Motion-Pool) contains the source, system boundary, slide deck and demo. The [stroke data archive](https://github.com/SuYLanM/Motion-Pool/blob/main/submission/Motion-Pool-Stroke-Detection-Data.zip) contains the raw IMU windows and the known early trigger. These are shared team records. The course requirements come from [Module 8](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/08-final-project.md).
 
 ## My reflection
 
