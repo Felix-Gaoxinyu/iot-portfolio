@@ -22,7 +22,8 @@ Every module page opens with a section **"My personal record"** containing:
 - **My reflection** — what I learned, written by me.
 
 After a horizontal rule, the page continues with the **shared pod record** (reports, Arduino sources,
-captures and photographs), copied unchanged from the pod repository and attributed to its author.
+captures and photographs), attributed to its source author. Earlier module imports preserve the
+original record; Modules 6 and 7 use adapted summaries with pinned source links and original images.
 Nothing in the shared part is presented as my individual measurement unless the module page says so.
 
 > **Status of the personal parts.** The module pages are complete in structure. Facts that only I can
@@ -39,6 +40,8 @@ Nothing in the shared part is presented as my individual measurement unless the 
 | 3 — Sensor characterization, calibration, uncertainty | LDR and DS18B20 characterization, calibration fits, repeatability, noise and uncertainty budget | Goals, contribution and reflection; peer review of the fits is `[to confirm]` | [Module 3](Module03/README.md#my-personal-record) |
 | 4 — Liquid measurement and sensor selection | Conductive and capacitive level, six-axis IMU (Sections 1–3) | Goals and reflection; Sections 4–6 are LudwigMo's material from another pod and stay attributed to him | [Module 4](Module04/README.md#my-personal-record) |
 | 5 — LEDs and light as output | PWM fade, RGB `R G B` REPL, 8-pixel WS2812B strip on real hardware | Goals and reflection; which tasks I flashed is `[to confirm]` | [Module 5](Module05/README.md#my-personal-record) |
+| 6 — LED matrix and interaction | Attributed matrix power/timing, breathing/sound and runner reports with original images; source and video links retained | Personal participation and reflection remain to confirm | [Module 6](Module06/README.md#my-personal-record) |
+| 7 — Motors and connectivity | Attributed motor bench, hysteresis, lock pulse and Wi-Fi phone records, with practical limits retained | Personal contribution remains to confirm; source evidence does not establish individual operation | [Module 7](Module07/README.md#my-personal-record) |
 | 0 — Pre-study | — | **Entirely my own work**, retained from my first submission | [Pre-study](pre-study/README.md) |
 
 The pre-study is the one part of this repository that was mine from the start and is unchanged. The
@@ -62,6 +65,11 @@ source of truth instead of two partially overlapping ones.
   classification and a four-tank decision sheet.
 - [Module 5 — LEDs and light as output](Module05/README.md) — PWM fade, RGB LED with a serial `R G B`
   REPL, and an 8-pixel WS2812B strip on real hardware.
+
+- [Module 6 — LED matrix, sound and installation](Module06/README.md) — task reports,
+  source-linked firmware, partner power measurements and short runner evidence.
+- [Module 7 — Motors, control rules and connectivity](Module07/README.md) — motor
+  comparison, hysteresis, bounded lock pulse and wireless failure/recovery records.
 
 ## Module 0 — Pre-study
 
